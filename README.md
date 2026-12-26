@@ -1,6 +1,31 @@
-# Ultimate Clipboard
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1e1b4b,100:7c3aed&height=200&section=header&text=Ultimate%20Clipboard&fontSize=50&fontColor=ffffff&fontAlignY=40&desc=Fast%20%C2%B7%20private%20%C2%B7%20native%20Windows%20clipboard%20manager&descAlignY=62&descSize=16&animation=fadeIn" alt="Ultimate Clipboard banner" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&lines=Your+clipboard%2C+remembered.;C%23+%C2%B7+WPF+%C2%B7+SQLite+%C2%B7+on-device+AI%3BNo+Electron.+No+cloud.+No+telemetry." alt="Typing animation" />
+</div>
+
+<div align="center">
+
+![C#](https://img.shields.io/badge/C%23-7c3aed?style=for-the-badge&logo=csharp&logoColor=white&labelColor=0d1117)
+![.NET 10](https://img.shields.io/badge/.NET%2010-7c3aed?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=0d1117)
+![WPF](https://img.shields.io/badge/WPF-22d3ee?style=for-the-badge&logo=windows&logoColor=0d1117&labelColor=0d1117)
+![SQLite](https://img.shields.io/badge/SQLite-22d3ee?style=for-the-badge&logo=sqlite&logoColor=0d1117&labelColor=0d1117)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-22d3ee?style=for-the-badge&logo=onnx&logoColor=0d1117&labelColor=0d1117)
+![Windows](https://img.shields.io/badge/Windows-22d3ee?style=for-the-badge&logo=windows11&logoColor=0d1117&labelColor=0d1117)
+
+</div>
+
+---
 
 A premium, fast, private, and native Windows clipboard manager built with **C#**, **WPF**, and **SQLite** for Windows 10 and Windows 11.
+
+## Why I built this
+
+Windows' built-in clipboard history only remembers text — and only a handful of entries. I kept losing screenshots, copied files, links and code snippets I needed again minutes later, and I didn't want to fix that with a slow Electron app that syncs my clipboard to someone else's cloud.
+
+Ultimate Clipboard is my answer: a native C#/WPF panel that opens with `Win + Shift + V`, remembers text, images, files, RTF and HTML in a local SQLite database, and never touches the network. I added on-device image tagging (MobileNetV2 via ONNX Runtime) so even a screenshot can be found again by typing what's in it, plus per-app exclusions so password managers are never captured.
 
 ---
 
@@ -149,3 +174,7 @@ UltimateClipboard/
 ├── PROGRESS.md                        # Progress tracking document
 └── README.md                          # Documentation
 ```
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,45:1e1b4b,100:0d1117&height=120&section=footer" alt="Footer wave" />
+</div>
